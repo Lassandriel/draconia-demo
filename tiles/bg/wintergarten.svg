@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="83.14" viewBox="0 0 96 83.14">
+  <!-- Wintergarten-Paletten-Icon (bg/wintergarten):
+       Das Spiel schneidet fuer Hex-Fallbacks oft die Mitte (x 24..72, y 9..74) aus.
+       Das zentrierte Bogenfenster-Joch ist daher exakt symmetrisch auf x=48 angelegt. -->
+  <defs>
+    <linearGradient id="iconGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e3f3ef"/>
+      <stop offset="50%" stop-color="#f1faf7"/>
+      <stop offset="100%" stop-color="#d8ede8"/>
+    </linearGradient>
+    <linearGradient id="centerGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f5e8"/>
+      <stop offset="45%" stop-color="#edf8f5"/>
+      <stop offset="100%" stop-color="#d5ebe5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Helle Aquaglas-Flaeche -->
+  <rect width="96" height="83.14" fill="url(#iconGlass)"/>
+
+  <!-- Durchscheinende Palmen-/Farn-Silhouette in den Seitenzonen (gedaempft) -->
+  <g fill="#8ec1b2" opacity="0.22">
+    <path d="M8 70 C10 56, 15 44, 21 36 C16 47, 13 58, 12 70 Z"/>
+    <path d="M88 70 C86 56, 81 44, 75 36 C80 47, 83 58, 84 70 Z"/>
+  </g>
+
+  <!-- Zentriertes Wintergarten-Bogenfenster (x 24..72, y 9..74) -->
+  <rect x="24" y="9" width="48" height="65" fill="url(#centerGlass)"/>
+
+  <!-- Zarte entfernte Blattwedel hinter der zentralen Scheibe -->
+  <g fill="#84bba9" stroke="#84bba9" stroke-linecap="round">
+    <path d="M48 73 Q48 52 48 34" fill="none" stroke-width="1.4" opacity="0.26"/>
+    <path d="M48 40 C41 37, 35 40, 31 46 C37 43, 42 41, 48 40 Z" stroke="none" opacity="0.24"/>
+    <path d="M48 40 C55 37, 61 40, 65 46 C59 43, 54 41, 48 40 Z" stroke="none" opacity="0.24"/>
+    <path d="M48 47 C40 46, 34 51, 30 58 C37 53, 42 50, 48 47 Z" stroke="none" opacity="0.22"/>
+    <path d="M48 47 C56 46, 62 51, 66 58 C59 53, 54 50, 48 47 Z" stroke="none" opacity="0.22"/>
+    <path d="M48 56 C41 56, 36 61, 33 67 C39 62, 43 59, 48 56 Z" stroke="none" opacity="0.20"/>
+    <path d="M48 56 C55 56, 60 61, 63 67 C57 62, 53 59, 48 56 Z" stroke="none" opacity="0.20"/>
+  </g>
+
+  <!-- Diagonale Lichtstreifen ueber der Glasscheibe -->
+  <polygon points="28,9 39,9 66,74 55,74" fill="#ffffff" opacity="0.30"/>
+  <polygon points="44,9 50,9 72,62 72,74 69,74" fill="#faf7ea" opacity="0.24"/>
+
+  <!-- Schlanke Seitenpfosten links & rechts (x=24, x=72) in Elfenbein-Gold -->
+  <g>
+    <rect x="23" y="0" width="2.2" height="83.14" fill="#cbb072"/>
+    <rect x="23" y="0" width="0.7" height="83.14" fill="#f7f0dc"/>
+    <rect x="70.8" y="0" width="2.2" height="83.14" fill="#cbb072"/>
+    <rect x="70.8" y="0" width="0.7" height="83.14" fill="#f7f0dc"/>
+  </g>
+
+  <!-- Oberer & unterer Kaempfer-Riegel -->
+  <rect x="0" y="8.2" width="96" height="2.0" fill="#cbb072"/>
+  <rect x="0" y="8.2" width="96" height="0.65" fill="#f7f0dc"/>
+  <rect x="0" y="73.0" width="96" height="2.0" fill="#cbb072"/>
+  <rect x="0" y="73.0" width="96" height="0.65" fill="#f7f0dc"/>
+
+  <!-- Feine gruenspan-tuerkise Quersprosse bei y=44 -->
+  <line x1="25.2" y1="43.5" x2="70.8" y2="43.5" stroke="#ffffff" stroke-width="0.6" opacity="0.75"/>
+  <line x1="25.2" y1="44.2" x2="70.8" y2="44.2" stroke="#7cb0a6" stroke-width="1.2"/>
+  <path d="M48 42.3 L49.9 44.2 L48 46.1 L46.1 44.2 Z" fill="#cbb072" stroke="#a9925c" stroke-width="0.35"/>
+
+  <!-- Geschwungener Jugendstil-Bogen + Zwickel-Ornamente (y 10..27) -->
+  <path d="M25.2 27.5 C27 14.5, 36.5 10.8, 48 10.8 C59.5 10.8, 69 14.5, 70.8 27.5"
+        fill="none" stroke="#7cb0a6" stroke-width="1.4"/>
+  <g fill="none" stroke="#7cb0a6" stroke-width="0.9" stroke-linecap="round">
+    <path d="M25.2 17.8 C29.5 17.5, 32.2 14.0, 35.2 10.4"/>
+    <path d="M25.2 22.0 C28.5 20.6, 29.8 17.6, 28.8 15.0 C28.0 13.4, 26.4 13.8, 26.4 15.2"/>
+    <path d="M70.8 17.8 C66.5 17.5, 63.8 14.0, 60.8 10.4"/>
+    <path d="M70.8 22.0 C67.5 20.6, 66.2 17.6, 67.2 15.0 C68.0 13.4, 69.6 13.8, 69.6 15.2"/>
+    <!-- Untere Eckvoluten -->
+    <path d="M25.2 64.0 C26.6 69.6, 31.0 72.2, 37.5 72.8"/>
+    <path d="M70.8 64.0 C69.4 69.6, 65.0 72.2, 58.5 72.8"/>
+  </g>
+
+  <!-- Goldene Knospen & Kreuzungsrosetten -->
+  <g fill="#cbb072">
+    <circle cx="29.0" cy="13.2" r="0.9"/>
+    <circle cx="67.0" cy="13.2" r="0.9"/>
+    <path d="M48 9.6 C49.3 11.6, 49.4 14.0, 48 16.0 C46.6 14.0, 46.7 11.6, 48 9.6 Z" stroke="#a9925c" stroke-width="0.35"/>
+    <circle cx="24.1" cy="9.2" r="1.9" stroke="#a9925c" stroke-width="0.35"/>
+    <circle cx="71.9" cy="9.2" r="1.9" stroke="#a9925c" stroke-width="0.35"/>
+    <circle cx="24.1" cy="74.0" r="1.9" stroke="#a9925c" stroke-width="0.35"/>
+    <circle cx="71.9" cy="74.0" r="1.9" stroke="#a9925c" stroke-width="0.35"/>
+  </g>
+</svg>

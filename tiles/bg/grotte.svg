@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="83.14" viewBox="0 0 96 83.14">
+  <!-- Unterwasser-Grotte & Zisterne (bg/grotte): Tiefes Schiefer-Petrol-Basaltgestein
+       mit feuchten Oberlicht-Kanten und zarten blass-aquafarbenen Wasserkrausel-Kaustiken.
+       Das Spiel schneidet die Mitte (x 24..72, y 9..74) aus und kachelt sie
+       gespiegelt - alle Steine, Fugen und Kaustiken sind symmetrisch angelegt. -->
+  <rect width="96" height="83.14" fill="#11222b"/>
+
+  <!-- Symmetrische Grotte-/Zisternen-Basaltquader (Fugen bei x=24, 48, 72 und y=9, 22, 35, 48, 61, 74) -->
+  <!-- Obere Randreihe (y = 0..8.3) -->
+  <rect x="0.7" y="0" width="46.6" height="8.3" rx="1.4" fill="#162c36"/>
+  <rect x="48.7" y="0" width="46.6" height="8.3" rx="1.4" fill="#162c36"/>
+
+  <!-- Reihe 1 (y = 9.7..21.3) -->
+  <rect x="0.7" y="9.7" width="22.6" height="11.6" rx="1.6" fill="#142832"/>
+  <rect x="24.7" y="9.7" width="22.6" height="11.6" rx="1.6" fill="#1d3946"/>
+  <rect x="48.7" y="9.7" width="22.6" height="11.6" rx="1.6" fill="#1d3946"/>
+  <rect x="72.7" y="9.7" width="22.6" height="11.6" rx="1.6" fill="#142832"/>
+
+  <!-- Reihe 2 (y = 22.7..34.3) -->
+  <rect x="0.7" y="22.7" width="22.6" height="11.6" rx="1.6" fill="#1d3946"/>
+  <rect x="24.7" y="22.7" width="46.6" height="11.6" rx="1.8" fill="#162c36"/>
+  <rect x="72.7" y="22.7" width="22.6" height="11.6" rx="1.6" fill="#1d3946"/>
+
+  <!-- Reihe 3 (y = 35.7..47.3) -->
+  <rect x="0.7" y="35.7" width="22.6" height="11.6" rx="1.6" fill="#18313c"/>
+  <rect x="24.7" y="35.7" width="22.6" height="11.6" rx="1.6" fill="#193440"/>
+  <rect x="48.7" y="35.7" width="22.6" height="11.6" rx="1.6" fill="#193440"/>
+  <rect x="72.7" y="35.7" width="22.6" height="11.6" rx="1.6" fill="#18313c"/>
+
+  <!-- Reihe 4 (y = 48.7..60.3) -->
+  <rect x="0.7" y="48.7" width="22.6" height="11.6" rx="1.6" fill="#142832"/>
+  <rect x="24.7" y="48.7" width="46.6" height="11.6" rx="1.8" fill="#1d3946"/>
+  <rect x="72.7" y="48.7" width="22.6" height="11.6" rx="1.6" fill="#142832"/>
+
+  <!-- Reihe 5 (y = 61.7..73.3) -->
+  <rect x="0.7" y="61.7" width="22.6" height="11.6" rx="1.6" fill="#162c36"/>
+  <rect x="24.7" y="61.7" width="22.6" height="11.6" rx="1.6" fill="#142832"/>
+  <rect x="48.7" y="61.7" width="22.6" height="11.6" rx="1.6" fill="#142832"/>
+  <rect x="72.7" y="61.7" width="22.6" height="11.6" rx="1.6" fill="#162c36"/>
+
+  <!-- Untere Randreihe (y = 74.7..83.14) -->
+  <rect x="0.7" y="74.7" width="46.6" height="8.44" rx="1.4" fill="#18313c"/>
+  <rect x="48.7" y="74.7" width="46.6" height="8.44" rx="1.4" fill="#18313c"/>
+
+  <!-- Feuchte Oberkanten-Highlights & symmetrische Schichtung -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M26 10.7 H46 M50 10.7 H70" stroke="#2a4f5e" stroke-width="1.1" opacity=".82"/>
+    <path d="M26 23.7 H70" stroke="#2a4f5e" stroke-width="1.1" opacity=".78"/>
+    <path d="M26 36.7 H46 M50 36.7 H70" stroke="#2a4f5e" stroke-width="1.1" opacity=".82"/>
+    <path d="M26 49.7 H70" stroke="#2a4f5e" stroke-width="1.1" opacity=".84"/>
+    <path d="M26 62.7 H46 M50 62.7 H70" stroke="#2a4f5e" stroke-width="1.1" opacity=".75"/>
+
+    <path d="M29 28.5 C36 27.6, 60 27.6, 67 28.5" stroke="#11222b" stroke-width="0.8" opacity=".6"/>
+    <path d="M29 54.5 C36 55.4, 60 55.4, 67 54.5" stroke="#11222b" stroke-width="0.8" opacity=".6"/>
+  </g>
+
+  <!-- Zarte spiegelsymmetrische Aqua-Kaustik-Lichtwellen (horizontale Tangenten bei x = 24, 48, 72) -->
+  <g fill="none" stroke="#6ee7dc" stroke-linecap="round">
+    <path d="M0 18 C8 18, 16 14.5, 24 14.5 C32 14.5, 40 19, 48 19 C56 19, 64 14.5, 72 14.5 C80 14.5, 88 18, 96 18"
+          stroke-width="1.6" opacity=".08"/>
+    <path d="M0 18 C8 18, 16 14.5, 24 14.5 C32 14.5, 40 19, 48 19 C56 19, 64 14.5, 72 14.5 C80 14.5, 88 18, 96 18"
+          stroke-width="0.7" opacity=".13"/>
+
+    <path d="M0 40.5 C8 40.5, 16 44, 24 44 C32 44, 40 39, 48 39 C56 39, 64 44, 72 44 C80 44, 88 40.5, 96 40.5"
+          stroke-width="1.6" opacity=".08"/>
+    <path d="M0 40.5 C8 40.5, 16 44, 24 44 C32 44, 40 39, 48 39 C56 39, 64 44, 72 44 C80 44, 88 40.5, 96 40.5"
+          stroke-width="0.7" opacity=".13"/>
+
+    <path d="M0 66 C8 66, 16 62.5, 24 62.5 C32 62.5, 40 67, 48 67 C56 67, 64 62.5, 72 62.5 C80 62.5, 88 66, 96 66"
+          stroke-width="1.6" opacity=".08"/>
+    <path d="M0 66 C8 66, 16 62.5, 24 62.5 C32 62.5, 40 67, 48 67 C56 67, 64 62.5, 72 62.5 C80 62.5, 88 66, 96 66"
+          stroke-width="0.7" opacity=".12"/>
+  </g>
+  <g fill="#6ee7dc">
+    <ellipse cx="48" cy="39" rx="3.5" ry="1.4" opacity=".09"/>
+    <circle cx="48" cy="39" r="1.0" opacity=".14"/>
+    <circle cx="24" cy="44" r="0.9" opacity=".12"/>
+    <circle cx="72" cy="44" r="0.9" opacity=".12"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="83.14" viewBox="0 0 96 83.14">
+  <!-- Franzoesische Boiserie (Elfenbein/Creme & Gold): Platzhalter.
+       Das Spiel schneidet die Mitte (x 24..72, y 9..74) aus und kachelt sie
+       gespiegelt - alle Linien und das Paneel sind daher symmetrisch angelegt. -->
+  <rect width="96" height="83.14" fill="#f1ece2"/>
+  <g fill="#c9a65a" opacity=".4">
+    <rect x="23.5" y="0" width="1" height="83.14"/>
+    <rect x="71.5" y="0" width="1" height="83.14"/>
+  </g>
+  <!-- Recessed inner panel centered in x 24..72, y 9..74 -->
+  <rect x="29" y="15" width="38" height="53" rx="1" fill="#ebe4d6"/>
+  <rect x="29" y="15" width="38" height="1.2" fill="#dcd3c1"/>
+  <rect x="29" y="66.8" width="38" height="1.2" fill="#faf7f0"/>
+  <rect x="29" y="15" width="1.2" height="53" fill="#dcd3c1"/>
+  <rect x="65.8" y="15" width="1.2" height="53" fill="#faf7f0"/>
+  <!-- Fine double gold molding -->
+  <rect x="30.5" y="16.5" width="35" height="50" fill="none" stroke="#c9a65a" stroke-width="0.9" opacity=".85"/>
+  <rect x="33" y="19" width="30" height="45" fill="none" stroke="#c9a65a" stroke-width="0.55" opacity=".55"/>
+  <!-- Symmetrical gold corner rosettes -->
+  <g fill="#c9a65a" opacity=".8">
+    <path d="M33 17.3 L33.8 19 L35.5 19 L33.8 19.8 L33 21.5 L32.2 19.8 L30.5 19 L32.2 18.2z"/>
+    <path d="M63 17.3 L63.8 19 L65.5 19 L63.8 19.8 L63 21.5 L62.2 19.8 L60.5 19 L62.2 18.2z"/>
+    <path d="M33 61.5 L33.8 63.2 L35.5 64 L33.8 64.8 L33 66.5 L32.2 64.8 L30.5 64 L32.2 63.2z"/>
+    <path d="M63 61.5 L63.8 63.2 L65.5 64 L63.8 64.8 L63 66.5 L62.2 64.8 L60.5 64 L62.2 63.2z"/>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="83.14" viewBox="0 0 96 83.14">
+  <!-- Caldera-Fels (Terrain-Hex-Icon): warmer Ocker-, Sand- und Terrakotta-Schichtfels.
+       Zentriert für Paletten-Vorschau (96x83.14) und ausgewogen im Mittelbereich (x 24..72, y 9..74). -->
+  <defs>
+    <linearGradient id="v_calderafels" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8aa7d"/>
+      <stop offset="0.55" stop-color="#c9966b"/>
+      <stop offset="1" stop-color="#ae7753"/>
+    </linearGradient>
+    <clipPath id="c_calderafels">
+      <polygon points="96.00,41.57 72.00,83.14 24.00,83.14 0.00,41.57 24.00,0.00 72.00,0.00"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#c_calderafels)">
+    <rect width="96" height="83.14" fill="url(#v_calderafels)"/>
+
+    <!-- Obere helle Tuff-Bank -->
+    <path d="M0 11 Q24 8 48 11 T96 11 L96 27 Q72 24 48 27 T0 27 Z" fill="#d8aa7d"/>
+    <path d="M0 11.7 Q24 8.7 48 11.7 T96 11.7" fill="none" stroke="#e2bc91" stroke-width="1.3" opacity="0.8"/>
+
+    <!-- Mittlere Terrakotta-Ignimbrit-Schicht -->
+    <path d="M0 27 Q24 24 48 27 T96 27 L96 42 Q72 45 48 42 T0 42 Z" fill="#ae7753"/>
+    <path d="M0 35 Q24 32 48 35 T96 35 L96 42 Q72 45 48 42 T0 42 Z" fill="#87553e" opacity="0.72"/>
+
+    <!-- Warme Ocker-/Sandstein-Terrasse -->
+    <path d="M0 42 Q24 45 48 42 T96 42 L96 60 Q72 57 48 60 T0 60 Z" fill="#c9966b"/>
+    <path d="M0 42.8 Q24 45.8 48 42.8 T96 42.8" fill="none" stroke="#e2bc91" stroke-width="1.35" opacity="0.78"/>
+    <path d="M0 49 Q24 52 48 49 T96 49 L96 55 Q72 53 48 55 T0 55 Z" fill="#d8aa7d" opacity="0.85"/>
+
+    <!-- Untere tiefe Skoria-/Terrakotta-Bank -->
+    <path d="M0 60 Q24 57 48 60 T96 60 L96 74 Q72 77 48 74 T0 74 Z" fill="#87553e"/>
+    <path d="M0 74 Q24 77 48 74 T96 74 L96 84 L0 84 Z" fill="#ae7753"/>
+
+    <!-- Feine Umbra-Schichtfugen (#59382e) -->
+    <g fill="none" stroke="#59382e" stroke-linecap="round">
+      <path d="M0 27 Q24 24 48 27 T96 27" stroke-width="1.15" opacity="0.72"/>
+      <path d="M0 42 Q24 45 48 42 T96 42" stroke-width="1.25" opacity="0.76"/>
+      <path d="M0 60 Q24 57 48 60 T96 60" stroke-width="1.2" opacity="0.74"/>
+      <path d="M0 74 Q24 77 48 74 T96 74" stroke-width="1.05" opacity="0.65"/>
+      <!-- Kurze senkrechte Abkühlungsklüfte -->
+      <path d="M36 27 Q38 35 35 42" stroke-width="0.9" opacity="0.62"/>
+      <path d="M62 42 Q60 51 63 59" stroke-width="0.9" opacity="0.62"/>
+      <path d="M46 60 Q48 67 45 74" stroke-width="0.85" opacity="0.58"/>
+    </g>
+
+    <!-- Fiamme-Linsen & dezente Quarzpunkte -->
+    <path d="M34 19 Q48 17 62 19 Q48 21 34 19 Z" fill="#ae7753" opacity="0.5"/>
+    <path d="M27 52 Q38 50 49 52 Q38 54 27 52 Z" fill="#e2bc91" opacity="0.55"/>
+    <path d="M51 67 Q62 65 73 67 Q62 69 51 67 Z" fill="#ae7753" opacity="0.55"/>
+    <g fill="#eed2a6" opacity="0.5">
+      <circle cx="31" cy="34" r="0.75"/>
+      <circle cx="56" cy="21" r="0.7"/>
+      <circle cx="66" cy="51" r="0.75"/>
+      <circle cx="38" cy="66" r="0.7"/>
+    </g>
+
+    <!-- Subtiler Hex-Lichtgrat links oben für Paletten-Lesbarkeit -->
+    <path d="M0.8 41.57 L24.3 0.8 L71.7 0.8" fill="none" stroke="#e2bc91" stroke-width="1.2" opacity="0.45"/>
+    <path d="M95.2 41.57 L71.7 82.34 L24.3 82.34" fill="none" stroke="#59382e" stroke-width="1.2" opacity="0.45"/>
+  </g>
+</svg>

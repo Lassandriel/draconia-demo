@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="83.14" viewBox="0 0 96 83.14">
+  <!-- Familien-Drachentherme (bg/therme): Helles Honig-Travertin-Quaderwerk mit
+       tuerkis-glasiertem Mosaik-/Wellenfriesband und Goldleisten.
+       Das Spiel schneidet die Mitte (x 24..72, y 9..74) aus und kachelt sie
+       gespiegelt - alle Linien und Ornamente sind symmetrisch angelegt. -->
+  <rect width="96" height="83.14" fill="#efe6d3"/>
+
+  <!-- Sanfte Flaechenvariation der Travertin-Quader -->
+  <rect x="0" y="9" width="24" height="13" fill="#ebe1cc"/>
+  <rect x="72" y="9" width="24" height="13" fill="#ebe1cc"/>
+  <rect x="24" y="9" width="48" height="13" fill="#f2ead9"/>
+  <rect x="24" y="22" width="24" height="13" fill="#eae0ca"/>
+  <rect x="48" y="22" width="24" height="13" fill="#ede3ce"/>
+  <rect x="24" y="48" width="24" height="13" fill="#ede3ce"/>
+  <rect x="48" y="48" width="24" height="13" fill="#eae0ca"/>
+  <rect x="24" y="61" width="48" height="13" fill="#f2ead9"/>
+  <rect x="0" y="61" width="24" height="13" fill="#ebe1cc"/>
+  <rect x="72" y="61" width="24" height="13" fill="#ebe1cc"/>
+
+  <!-- Weiche Travertin-Oberlichtfasen & Mineral-Aederung -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M25 10.2 H71 M25 62.2 H71" stroke="#fbf7ee" stroke-width="1" opacity=".85"/>
+    <path d="M25 23.2 H47 M49 23.2 H71 M25 49.2 H47 M49 49.2 H71" stroke="#fbf7ee" stroke-width="1" opacity=".8"/>
+    <path d="M29 15.5 C38 14.7, 58 16.3, 67 15.5" stroke="#dfd1b7" stroke-width="0.75" opacity=".6"/>
+    <path d="M29 67.5 C38 68.3, 58 66.7, 67 67.5" stroke="#dfd1b7" stroke-width="0.75" opacity=".6"/>
+    <path d="M28 28.5 C34 29.1, 41 27.9, 45 28.5 M51 28.5 C55 27.9, 62 29.1, 68 28.5" stroke="#dfd1b7" stroke-width="0.7" opacity=".55"/>
+    <path d="M28 54.5 C34 53.9, 41 55.1, 45 54.5 M51 54.5 C55 55.1, 62 53.9, 68 54.5" stroke="#dfd1b7" stroke-width="0.7" opacity=".55"/>
+  </g>
+
+  <!-- Symmetrische Travertin-Quaderfugen -->
+  <g fill="#d5c8b0">
+    <rect x="0" y="8.4" width="96" height="1.2"/>
+    <rect x="0" y="21.4" width="96" height="1.2"/>
+    <rect x="0" y="60.4" width="96" height="1.2"/>
+    <rect x="0" y="73.4" width="96" height="1.2"/>
+    <rect x="23.4" y="9" width="1.2" height="13"/>
+    <rect x="71.4" y="9" width="1.2" height="13"/>
+    <rect x="23.4" y="61" width="1.2" height="13"/>
+    <rect x="71.4" y="61" width="1.2" height="13"/>
+    <rect x="47.4" y="0" width="1.2" height="9"/>
+    <rect x="47.4" y="22" width="1.2" height="13"/>
+    <rect x="47.4" y="48" width="1.2" height="13"/>
+    <rect x="47.4" y="74" width="1.2" height="9.14"/>
+  </g>
+
+  <!-- Tuerkis-glasiertes Mosaik- und Wellenfriesband (y 35..48, zentriert um 41.5) -->
+  <rect x="0" y="35.6" width="96" height="11.8" fill="#2a8789"/>
+  <rect x="0" y="36.0" width="96" height="2.4" fill="#4aa8aa" opacity=".55"/>
+  <rect x="0" y="44.8" width="96" height="2.2" fill="#1e686b" opacity=".55"/>
+  <g stroke="#1b5c5f" stroke-width="0.7" opacity=".48">
+    <line x1="12" y1="36" x2="12" y2="47"/>
+    <line x1="36" y1="36" x2="36" y2="47"/>
+    <line x1="60" y1="36" x2="60" y2="47"/>
+    <line x1="84" y1="36" x2="84" y2="47"/>
+  </g>
+  <!-- Spiegelsymmetrische Welle ueber x = 24, 48, 72 -->
+  <path d="M0 44.5 C8 44.5, 16 38.5, 24 38.5 C32 38.5, 40 44.5, 48 44.5 C56 44.5, 64 38.5, 72 38.5 C80 38.5, 88 44.5, 96 44.5"
+        fill="none" stroke="#e8d8a8" stroke-width="1.05" opacity=".88"/>
+  <g fill="#e8d8a8" opacity=".8">
+    <circle cx="24" cy="42.4" r="0.85"/>
+    <circle cx="48" cy="40.6" r="0.85"/>
+    <circle cx="72" cy="42.4" r="0.85"/>
+  </g>
+  <rect x="0" y="34.8" width="96" height="1.1" fill="#c9a65a"/>
+  <rect x="0" y="47.1" width="96" height="1.1" fill="#c9a65a"/>
+</svg>

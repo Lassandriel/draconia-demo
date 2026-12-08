@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="83.14" viewBox="0 0 96 83.14">
+  <!-- Caldera-Höhle (Hintergrund-Hex-Icon): tiefes warmes Umbra/Terrakotta mit weichen
+       vulkanischen Bändern und winzigen Bernstein-Glints, optimiert für Figuren-Lesbarkeit. -->
+  <defs>
+    <linearGradient id="v_calderahoehle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35211b"/>
+      <stop offset="1" stop-color="#221411"/>
+    </linearGradient>
+    <clipPath id="c_calderahoehle">
+      <polygon points="96.00,41.57 72.00,83.14 24.00,83.14 0.00,41.57 24.00,0.00 72.00,0.00"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#c_calderahoehle)">
+    <rect width="96" height="83.14" fill="url(#v_calderahoehle)"/>
+
+    <!-- Weiche vulkanische Schichtbänder -->
+    <path d="M0 14 Q24 11 48 14 T96 14 L96 28 Q72 25 48 28 T0 28 Z" fill="#3a241d"/>
+    <path d="M0 36 Q24 39 48 36 T96 36 L96 51 Q72 54 48 51 T0 51 Z" fill="#4a2f25" opacity="0.62"/>
+    <path d="M0 57 Q24 54 48 57 T96 57 L96 71 Q72 68 48 71 T0 71 Z" fill="#1f1310" opacity="0.7"/>
+
+    <!-- Subtile Grat- und Schattenlinien -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M0 14.5 Q24 11.5 48 14.5 T96 14.5" stroke="#664133" stroke-width="0.9" opacity="0.45"/>
+      <path d="M0 28 Q24 25 48 28 T96 28" stroke="#1f1310" stroke-width="1.2" opacity="0.72"/>
+      <path d="M0 36.5 Q24 39.5 48 36.5 T96 36.5" stroke="#664133" stroke-width="0.9" opacity="0.48"/>
+      <path d="M0 51 Q24 54 48 51 T96 51" stroke="#1f1310" stroke-width="1.25" opacity="0.75"/>
+    </g>
+
+    <!-- Weiche Höhlen-Nische in der Mitte -->
+    <path d="M32 43 Q48 39 64 43 Q48 47 32 43 Z" fill="#1f1310" opacity="0.58"/>
+    <path d="M35 41.8 Q48 39.5 61 41.8" fill="none" stroke="#664133" stroke-width="0.8" opacity="0.45"/>
+
+    <!-- Winzige warme Bernstein-/Mineral-Glints -->
+    <g>
+      <circle cx="34" cy="22" r="2.0" fill="#e6b35a" opacity="0.12"/>
+      <circle cx="34" cy="22" r="0.7" fill="#f4ca78" opacity="0.6"/>
+      <circle cx="63" cy="39" r="2.0" fill="#e6b35a" opacity="0.12"/>
+      <circle cx="63" cy="39" r="0.7" fill="#f4ca78" opacity="0.58"/>
+      <circle cx="43" cy="61" r="0.65" fill="#e6b35a" opacity="0.52"/>
+    </g>
+  </g>
+</svg>

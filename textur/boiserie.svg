@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <!-- French white-and-gold boiserie wall paneling: bright warm ivory,
+       recessed panels with top-left bevel lighting, fine gold moldings,
+       tiny corner rosettes, and subtle plaster grain. Seamless 96x96 tile. -->
+  <defs>
+    <filter id="g" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="11" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  3 0 0 0 -1.25" result="a"/>
+      <feFlood flood-color="#8b7d66"/>
+      <feComposite in2="a" operator="in"/>
+    </filter>
+    <!-- Single tall upper panel (40x52) + lower dado panel (40x20) at x=4 -->
+    <g id="bay">
+      <!-- Vertical stile highlight/shadow seam on left edge of bay -->
+      <line x1="0.5" y1="0" x2="0.5" y2="96" stroke="#fbf8f2" stroke-width="1" opacity=".85"/>
+      <line x1="47.5" y1="0" x2="47.5" y2="96" stroke="#ddd4c3" stroke-width="0.9" opacity=".65"/>
+
+      <!-- Upper salon panel (x=4..44, y=5..58) -->
+      <rect x="4" y="5" width="40" height="53" rx="1" fill="#ede6d9"/>
+      <!-- Recessed shadow top/left, light bottom/right (light from top-left) -->
+      <path d="M4.6 5.6 H43.4 M4.6 5.6 V57.4" fill="none" stroke="#d5cbb8" stroke-width="1.2"/>
+      <path d="M4.6 57.4 H43.4 M43.4 5.6 V57.4" fill="none" stroke="#fcfaf4" stroke-width="1.2"/>
+      <!-- Outer & inner fine gold molding -->
+      <rect x="6.5" y="7.5" width="35" height="48" rx="0.5" fill="none" stroke="#c9a65a" stroke-width="0.95" opacity=".88"/>
+      <rect x="9" y="10" width="30" height="43" rx="0.5" fill="none" stroke="#c9a65a" stroke-width="0.55" opacity=".5"/>
+      <!-- Subtle lighter inner field highlight -->
+      <rect x="9.5" y="10.5" width="29" height="42" fill="#f3eee4" opacity=".65"/>
+      <!-- Tiny gold corner rosettes -->
+      <g fill="#c9a65a" opacity=".82">
+        <path d="M9 8.4 L9.7 9.7 L11 10.4 L9.7 11.1 L9 12.4 L8.3 11.1 L7 10.4 L8.3 9.7z"/>
+        <path d="M39 8.4 L39.7 9.7 L41 10.4 L39.7 11.1 L39 12.4 L38.3 11.1 L37 10.4 L38.3 9.7z"/>
+        <path d="M9 50.6 L9.7 51.9 L11 52.6 L9.7 53.3 L9 54.6 L8.3 53.3 L7 52.6 L8.3 51.9z"/>
+        <path d="M39 50.6 L39.7 51.9 L41 52.6 L39.7 53.3 L39 54.6 L38.3 53.3 L37 52.6 L38.3 51.9z"/>
+      </g>
+
+      <!-- Lower dado / wainscot panel (x=4..44, y=69..90) -->
+      <rect x="4" y="69" width="40" height="21" rx="1" fill="#ede6d9"/>
+      <path d="M4.6 69.6 H43.4 M4.6 69.6 V89.4" fill="none" stroke="#d5cbb8" stroke-width="1.2"/>
+      <path d="M4.6 89.4 H43.4 M43.4 69.6 V89.4" fill="none" stroke="#fcfaf4" stroke-width="1.2"/>
+      <rect x="6.5" y="71.5" width="35" height="16" rx="0.5" fill="none" stroke="#c9a65a" stroke-width="0.9" opacity=".85"/>
+      <rect x="9" y="74" width="30" height="11" fill="#f3eee4" opacity=".6"/>
+      <g fill="#c9a65a" opacity=".78">
+        <circle cx="9" cy="74" r="1.0"/>
+        <circle cx="39" cy="74" r="1.0"/>
+        <circle cx="9" cy="85" r="1.0"/>
+        <circle cx="39" cy="85" r="1.0"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- Warm luminous ivory base -->
+  <rect width="96" height="96" fill="#f2ede3"/>
+
+  <!-- Two matching boiserie bays -->
+  <use href="#bay" x="0" y="0"/>
+  <use href="#bay" x="48" y="0"/>
+
+  <!-- Seamless horizontal chair-rail molding between upper and dado panels -->
+  <rect x="0" y="61.5" width="96" height="4" fill="#f5f0e7"/>
+  <line x1="0" y1="61.5" x2="96" y2="61.5" stroke="#fcfaf4" stroke-width="1"/>
+  <line x1="0" y1="63.3" x2="96" y2="63.3" stroke="#c9a65a" stroke-width="0.8" opacity=".8"/>
+  <line x1="0" y1="65.5" x2="96" y2="65.5" stroke="#d5cbb8" stroke-width="1"/>
+
+  <!-- Seamless subtle top/bottom cornice bead line -->
+  <line x1="0" y1="1.2" x2="96" y2="1.2" stroke="#c9a65a" stroke-width="0.65" opacity=".45"/>
+  <line x1="0" y1="94.8" x2="96" y2="94.8" stroke="#d5cbb8" stroke-width="0.8" opacity=".6"/>
+
+  <!-- Subtle plaster grain -->
+  <rect width="96" height="96" filter="url(#g)" opacity="0.1"/>
+</svg>

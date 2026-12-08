@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="83.14" viewBox="0 0 96 83.14">
+  <!-- Hof- und Gartenpflaster (terrain/pflaster): warme Sandstein-/Travertin-Platten
+       im versetzten Grand-Trianon-Verband mit Sonnenlicht-Fasen von links oben
+       und warmem Ocker-Sand-Moertel. Zentriert fuer Paletten-Vorschau (96x83.14). -->
+  <defs>
+    <clipPath id="c_pflaster">
+      <polygon points="96.00,41.57 72.00,83.14 24.00,83.14 0.00,41.57 24.00,0.00 72.00,0.00"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#c_pflaster)">
+    <!-- Warmer Ocker-Sand-Moertelgrund -->
+    <rect width="96" height="83.14" fill="#a99679"/>
+
+    <!-- Reihe 1 (y = 0.8..19.2) -->
+    <g>
+      <rect x="12.9" y="0.8" width="34.2" height="18.4" rx="1.3" fill="#d5c8b2"/>
+      <path d="M13.9 1.8 H46.1 M13.9 1.8 V18.2" fill="none" stroke="#f2ebdd" stroke-width="1.25" opacity=".88"/>
+      <path d="M13.9 18.2 H46.1 M46.1 1.8 V18.2" fill="none" stroke="#a69478" stroke-width="1.25" opacity=".76"/>
+      <path d="M18 9.8 C27 9.1, 36 10.5, 43 9.7" fill="none" stroke="#c3b196" stroke-width="0.7" opacity=".55"/>
+
+      <rect x="48.9" y="0.8" width="34.2" height="18.4" rx="1.3" fill="#dfd4c0"/>
+      <path d="M49.9 1.8 H82.1 M49.9 1.8 V18.2" fill="none" stroke="#f6f1e6" stroke-width="1.25" opacity=".9"/>
+      <path d="M49.9 18.2 H82.1 M82.1 1.8 V18.2" fill="none" stroke="#a9977b" stroke-width="1.25" opacity=".74"/>
+      <path d="M53 10.2 C62 10.9, 71 9.5, 78 10.3" fill="none" stroke="#cbbca2" stroke-width="0.7" opacity=".55"/>
+    </g>
+
+    <!-- Reihe 2 (y = 21.0..41.2, versetzt) -->
+    <g>
+      <rect x="0.8" y="21.0" width="29.3" height="20.2" rx="1.3" fill="#cbbca2"/>
+      <path d="M1.8 22.0 H29.1 M1.8 22.0 V40.2" fill="none" stroke="#efe6d6" stroke-width="1.25" opacity=".86"/>
+      <path d="M1.8 40.2 H29.1 M29.1 22.0 V40.2" fill="none" stroke="#a28f73" stroke-width="1.25" opacity=".78"/>
+      <path d="M8 31.0 C15 30.3, 21 31.6, 27 30.8" fill="none" stroke="#baa688" stroke-width="0.7" opacity=".55"/>
+
+      <rect x="31.9" y="21.0" width="32.2" height="20.2" rx="1.3" fill="#dfd4c0"/>
+      <path d="M32.9 22.0 H63.1 M32.9 22.0 V40.2" fill="none" stroke="#f6f1e6" stroke-width="1.25" opacity=".9"/>
+      <path d="M32.9 40.2 H63.1 M63.1 22.0 V40.2" fill="none" stroke="#a9977b" stroke-width="1.25" opacity=".74"/>
+      <path d="M36 29.0 C44 29.7, 53 28.3, 60 29.1" fill="none" stroke="#cbbca2" stroke-width="0.75" opacity=".56"/>
+      <path d="M37 34.8 C45 34.1, 54 35.4, 60 34.7" fill="none" stroke="#f2ebdd" stroke-width="0.65" opacity=".72"/>
+      <ellipse cx="48" cy="31.8" rx="1.8" ry="0.55" fill="#c4b295" opacity=".48"/>
+
+      <rect x="65.9" y="21.0" width="29.3" height="20.2" rx="1.3" fill="#d5c8b2"/>
+      <path d="M66.9 22.0 H94.2 M66.9 22.0 V40.2" fill="none" stroke="#f2ebdd" stroke-width="1.25" opacity=".88"/>
+      <path d="M66.9 40.2 H94.2 M94.2 22.0 V40.2" fill="none" stroke="#a69478" stroke-width="1.25" opacity=".76"/>
+      <path d="M69 31.2 C76 31.9, 83 30.5, 90 31.3" fill="none" stroke="#c3b196" stroke-width="0.7" opacity=".55"/>
+    </g>
+
+    <!-- Reihe 3 (y = 43.0..62.2, versetzt) -->
+    <g>
+      <rect x="-4.0" y="43.0" width="22.1" height="19.2" rx="1.3" fill="#d5c8b2"/>
+      <path d="M-3.0 44.0 H17.1 M17.1 44.0 V61.2" fill="none" stroke="#a69478" stroke-width="1.25" opacity=".76"/>
+
+      <rect x="19.9" y="43.0" width="26.2" height="19.2" rx="1.3" fill="#cbbca2"/>
+      <path d="M20.9 44.0 H45.1 M20.9 44.0 V61.2" fill="none" stroke="#efe6d6" stroke-width="1.25" opacity=".86"/>
+      <path d="M20.9 61.2 H45.1 M45.1 44.0 V61.2" fill="none" stroke="#a28f73" stroke-width="1.25" opacity=".78"/>
+      <path d="M24 52.2 C30 51.5, 37 52.8, 42 52.0" fill="none" stroke="#baa688" stroke-width="0.7" opacity=".56"/>
+      <circle cx="34" cy="55.2" r="0.7" fill="#a89477" opacity=".5"/>
+
+      <rect x="47.9" y="43.0" width="29.2" height="19.2" rx="1.3" fill="#d5c8b2"/>
+      <path d="M48.9 44.0 H76.1 M48.9 44.0 V61.2" fill="none" stroke="#f2ebdd" stroke-width="1.25" opacity=".88"/>
+      <path d="M48.9 61.2 H76.1 M76.1 44.0 V61.2" fill="none" stroke="#a69478" stroke-width="1.25" opacity=".76"/>
+      <path d="M52 51.2 C59 51.9, 67 50.5, 73 51.3" fill="none" stroke="#c3b196" stroke-width="0.7" opacity=".56"/>
+      <path d="M53 56.2 C60 55.5, 68 56.8, 74 56.0" fill="none" stroke="#eee5d5" stroke-width="0.65" opacity=".7"/>
+
+      <rect x="78.9" y="43.0" width="21.1" height="19.2" rx="1.3" fill="#dfd4c0"/>
+      <path d="M79.9 44.0 H99.0 M79.9 44.0 V61.2" fill="none" stroke="#f6f1e6" stroke-width="1.25" opacity=".9"/>
+    </g>
+
+    <!-- Reihe 4 (y = 64.0..82.4, versetzt) -->
+    <g>
+      <rect x="12.9" y="64.0" width="24.2" height="18.4" rx="1.3" fill="#dfd4c0"/>
+      <path d="M13.9 65.0 H36.1 M13.9 65.0 V81.4" fill="none" stroke="#f6f1e6" stroke-width="1.25" opacity=".9"/>
+      <path d="M13.9 81.4 H36.1 M36.1 65.0 V81.4" fill="none" stroke="#a9977b" stroke-width="1.25" opacity=".74"/>
+
+      <rect x="38.9" y="64.0" width="28.2" height="18.4" rx="1.3" fill="#cbbca2"/>
+      <path d="M39.9 65.0 H66.1 M39.9 65.0 V81.4" fill="none" stroke="#efe6d6" stroke-width="1.25" opacity=".86"/>
+      <path d="M39.9 81.4 H66.1 M66.1 65.0 V81.4" fill="none" stroke="#a28f73" stroke-width="1.25" opacity=".78"/>
+      <path d="M43 72.5 C50 71.8, 57 73.1, 63 72.3" fill="none" stroke="#baa688" stroke-width="0.7" opacity=".55"/>
+
+      <rect x="68.9" y="64.0" width="20.2" height="18.4" rx="1.3" fill="#d5c8b2"/>
+      <path d="M69.9 65.0 H88.1 M69.9 65.0 V81.4" fill="none" stroke="#f2ebdd" stroke-width="1.25" opacity=".88"/>
+    </g>
+
+    <!-- Subtiler Hex-Lichtgrat links oben fuer Paletten-Lesbarkeit -->
+    <path d="M0.8 41.57 L24.3 0.8 L71.7 0.8" fill="none" stroke="#f6f1e6" stroke-width="1.2" opacity="0.52"/>
+    <path d="M95.2 41.57 L71.7 82.34 L24.3 82.34" fill="none" stroke="#7c684b" stroke-width="1.2" opacity="0.45"/>
+  </g>
+</svg>

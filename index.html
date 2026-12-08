@@ -6,6 +6,13 @@
 <title>Draconia — Zephyrion</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style>
+  /* Game fonts (docs/RECHERCHE_UI.md, SIL OFL): Jean puts the files into
+     public/fonts/. Until then the canvas falls back to the next font. */
+  @font-face { font-family: "Alegreya Sans"; font-weight: 500; src: url("fonts/alegreya-sans-500.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Alegreya Sans"; font-weight: 700; src: url("fonts/alegreya-sans-700.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Alegreya"; font-style: italic; font-weight: 500; src: url("fonts/alegreya-italic-500.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Alegreya"; font-style: italic; font-weight: 700; src: url("fonts/alegreya-italic-700.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Alegreya"; font-weight: 500; src: url("fonts/alegreya-500.woff2") format("woff2"); font-display: swap; }
   html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1830; }
   canvas { display: block; }
   #hud {
@@ -23,7 +30,7 @@
     background: rgba(20,18,26,.72); padding: 7px 12px; border-radius: 5px;
   }
 </style>
-  <script type="module" crossorigin src="./assets/game-BLyjMzMJ.js"></script>
+  <script type="module" crossorigin src="./assets/game-CaRisbI3.js"></script>
 </head>
 <body>
   <canvas id="c"></canvas>

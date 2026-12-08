@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <!-- Underwater Grotto & Cistern (Unterwasser-Grotte -4 / Zisterne -3):
+       deep slate-teal damp volcanic cavern masonry/basalt with top-left wet
+       highlights and delicate shimmering pale-aqua water-caustic light ripples
+       at subtle opacity (0.08..0.15) so crystal decors pop vibrantly.
+       Strictly seamless 96x96 tile. -->
+  <defs>
+    <filter id="grotteGrain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.62 0.24" numOctaves="3" seed="31" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -1.1" result="a"/>
+      <feFlood flood-color="#0a161c"/>
+      <feComposite in2="a" operator="in"/>
+    </filter>
+
+    <!-- Row 1 wrapping basalt block (x = -18.0..14.0, reused at +96) -->
+    <g id="g_r1_wrap">
+      <rect x="-18.0" y="0.8" width="32.0" height="22.4" rx="2.0" fill="#162c36"/>
+      <path d="M-16.2 1.8 H12.0 M-17.0 2.6 V21.4" fill="none" stroke="#2a4f5e" stroke-width="1.3" stroke-linecap="round" opacity=".82"/>
+      <path d="M-16.0 22.2 H12.2 M13.0 2.6 V21.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+      <path d="M-13 9.5 C-5 8.4, 3 10.6, 10 9.2" fill="none" stroke="#11222b" stroke-width="0.9" opacity=".65"/>
+      <path d="M-9 15.8 C-1 15.0, 5 16.5, 11 15.4" fill="none" stroke="#2a4f5e" stroke-width="0.7" opacity=".45"/>
+    </g>
+
+    <!-- Row 2 wrapping basalt block (x = -12.0..26.0, reused at +96) -->
+    <g id="g_r2_wrap">
+      <rect x="-12.0" y="24.8" width="38.0" height="22.4" rx="2.2" fill="#1d3946"/>
+      <path d="M-10.2 25.8 H24.0 M-11.0 26.6 V45.4" fill="none" stroke="#2a4f5e" stroke-width="1.35" stroke-linecap="round" opacity=".88"/>
+      <path d="M-10.0 46.2 H24.2 M25.0 26.6 V45.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+      <path d="M-7 33.4 C4 34.4, 14 32.0, 22 33.6" fill="none" stroke="#11222b" stroke-width="0.9" opacity=".6"/>
+      <path d="M-4 39.8 C6 38.8, 16 40.6, 23 39.4" fill="none" stroke="#2a4f5e" stroke-width="0.7" opacity=".48"/>
+      <ellipse cx="9" cy="36.6" rx="2.8" ry="1.1" fill="#142832" opacity=".55"/>
+    </g>
+
+    <!-- Row 3 wrapping basalt block (x = -22.0..8.0, reused at +96) -->
+    <g id="g_r3_wrap">
+      <rect x="-22.0" y="48.8" width="30.0" height="22.4" rx="2.0" fill="#18313c"/>
+      <path d="M-20.2 49.8 H6.0 M-21.0 50.6 V69.4" fill="none" stroke="#2a4f5e" stroke-width="1.3" stroke-linecap="round" opacity=".84"/>
+      <path d="M-20.0 70.2 H6.2 M7.0 50.6 V69.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+      <path d="M-17 57.6 C-9 56.8, -2 58.6, 5 57.4" fill="none" stroke="#11222b" stroke-width="0.85" opacity=".62"/>
+      <path d="M-14 64.2 C-6 65.0, 0 63.4, 5 64.2" fill="none" stroke="#2a4f5e" stroke-width="0.65" opacity=".45"/>
+    </g>
+
+    <!-- Row 4 wrapping basalt block (x = -8.0..20.0, reused at +96) -->
+    <g id="g_r4_wrap">
+      <rect x="-8.0" y="72.8" width="28.0" height="22.4" rx="2.1" fill="#142832"/>
+      <path d="M-6.2 73.8 H18.0 M-7.0 74.6 V93.4" fill="none" stroke="#2a4f5e" stroke-width="1.3" stroke-linecap="round" opacity=".8"/>
+      <path d="M-6.0 94.2 H18.2 M19.0 74.6 V93.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+      <path d="M-4 81.8 C3 81.0, 10 82.8, 17 81.6" fill="none" stroke="#11222b" stroke-width="0.85" opacity=".64"/>
+      <path d="M-2 88.2 C5 89.0, 12 87.4, 17 88.4" fill="none" stroke="#2a4f5e" stroke-width="0.65" opacity=".42"/>
+    </g>
+
+    <!-- Subtle shimmering pale-aqua water-caustic ripples (non-overlapping tile unit for 3x3 wrap) -->
+    <g id="grotte_caustics" fill="none" stroke="#6ee7dc" stroke-linecap="round">
+      <!-- Primary caustic web curves -->
+      <path d="M8 14 C22 8, 34 22, 48 16 C62 10, 74 20, 90 12" stroke-width="1.8" opacity=".08"/>
+      <path d="M8 14 C22 8, 34 22, 48 16 C62 10, 74 20, 90 12" stroke-width="0.7" opacity=".12"/>
+
+      <path d="M18 42 C32 34, 46 48, 60 39 C72 32, 82 42, 94 37" stroke-width="1.7" opacity=".08"/>
+      <path d="M18 42 C32 34, 46 48, 60 39 C72 32, 82 42, 94 37" stroke-width="0.7" opacity=".13"/>
+
+      <path d="M4 67 C18 61, 30 74, 46 66 C60 59, 76 71, 88 64" stroke-width="1.8" opacity=".08"/>
+      <path d="M4 67 C18 61, 30 74, 46 66 C60 59, 76 71, 88 64" stroke-width="0.7" opacity=".12"/>
+
+      <!-- Delicate vertical/diagonal caustic cross-filaments (can cross tile borders) -->
+      <path d="M31 6 C28 19, 36 28, 33 41 C30 53, 39 63, 35 76" stroke-width="0.75" opacity=".10"/>
+      <path d="M71 2 C76 16, 68 29, 74 44 C79 56, 69 70, 73 84" stroke-width="0.75" opacity=".10"/>
+      <path d="M52 72 C58 82, 49 91, 55 102" stroke-width="0.75" opacity=".10"/>
+      <path d="M12 78 C17 88, 9 96, 15 106" stroke-width="0.7" opacity=".09"/>
+
+      <!-- Soft caustic ripple nodes -->
+      <ellipse cx="33" cy="17" rx="3.4" ry="1.4" fill="#6ee7dc" stroke="none" opacity=".08"/>
+      <ellipse cx="64" cy="39" rx="3.8" ry="1.5" fill="#6ee7dc" stroke="none" opacity=".09"/>
+      <ellipse cx="47" cy="66" rx="3.2" ry="1.3" fill="#6ee7dc" stroke="none" opacity=".08"/>
+      <circle cx="72" cy="15" r="1.1" fill="#6ee7dc" stroke="none" opacity=".14"/>
+      <circle cx="33" cy="40" r="1.2" fill="#6ee7dc" stroke="none" opacity=".14"/>
+      <circle cx="13" cy="86" r="1.0" fill="#6ee7dc" stroke="none" opacity=".13"/>
+    </g>
+  </defs>
+
+  <!-- Deep wet slate-teal cavern fissure & mortar base -->
+  <rect width="96" height="96" fill="#11222b"/>
+
+  <!-- Row 1 (y = 0.8..23.2) -->
+  <use href="#g_r1_wrap" x="0" y="0"/>
+  <use href="#g_r1_wrap" x="96" y="0"/>
+  <g>
+    <rect x="15.6" y="0.8" width="34.0" height="22.4" rx="2.2" fill="#1d3946"/>
+    <path d="M17.4 1.8 H47.6 M16.6 2.6 V21.4" fill="none" stroke="#2a4f5e" stroke-width="1.35" stroke-linecap="round" opacity=".88"/>
+    <path d="M17.6 22.2 H47.8 M48.6 2.6 V21.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+    <path d="M21 8.6 C30 9.8, 39 7.5, 46 9.0" fill="none" stroke="#11222b" stroke-width="0.9" opacity=".62"/>
+    <path d="M23 15.8 C31 14.8, 39 16.6, 46 15.5" fill="none" stroke="#2a4f5e" stroke-width="0.7" opacity=".48"/>
+    <ellipse cx="34" cy="12.2" rx="2.5" ry="0.95" fill="#142832" opacity=".52"/>
+
+    <rect x="51.2" y="0.8" width="25.2" height="22.4" rx="2.0" fill="#152b35"/>
+    <path d="M53.0 1.8 H74.4 M52.2 2.6 V21.4" fill="none" stroke="#2a4f5e" stroke-width="1.3" stroke-linecap="round" opacity=".8"/>
+    <path d="M53.2 22.2 H74.6 M75.4 2.6 V21.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+    <path d="M55 11.2 C61 10.3, 68 12.1, 73 11.0" fill="none" stroke="#11222b" stroke-width="0.85" opacity=".64"/>
+    <path d="M56 17.0 C62 17.8, 67 16.3, 72 17.1" fill="none" stroke="#2a4f5e" stroke-width="0.65" opacity=".42"/>
+  </g>
+
+  <!-- Row 2 (y = 24.8..47.2, staggered) -->
+  <use href="#g_r2_wrap" x="0" y="0"/>
+  <use href="#g_r2_wrap" x="96" y="0"/>
+  <g>
+    <rect x="27.6" y="24.8" width="27.6" height="22.4" rx="2.0" fill="#142730"/>
+    <path d="M29.4 25.8 H53.2 M28.6 26.6 V45.4" fill="none" stroke="#2a4f5e" stroke-width="1.3" stroke-linecap="round" opacity=".78"/>
+    <path d="M29.6 46.2 H53.4 M54.2 26.6 V45.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+    <path d="M31 34.5 C38 33.6, 45 35.4, 51 34.2" fill="none" stroke="#11222b" stroke-width="0.85" opacity=".64"/>
+    <path d="M32 40.4 C39 41.2, 46 39.6, 52 40.5" fill="none" stroke="#2a4f5e" stroke-width="0.65" opacity=".42"/>
+
+    <rect x="56.8" y="24.8" width="25.6" height="22.4" rx="2.1" fill="#18323e"/>
+    <path d="M58.6 25.8 H80.4 M57.8 26.6 V45.4" fill="none" stroke="#2a4f5e" stroke-width="1.3" stroke-linecap="round" opacity=".84"/>
+    <path d="M58.8 46.2 H80.6 M81.4 26.6 V45.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+    <path d="M60 32.8 C66 33.7, 73 32.0, 79 33.1" fill="none" stroke="#11222b" stroke-width="0.85" opacity=".62"/>
+    <path d="M61 39.2 C67 38.4, 74 40.0, 79 39.0" fill="none" stroke="#2a4f5e" stroke-width="0.65" opacity=".46"/>
+  </g>
+
+  <!-- Row 3 (y = 48.8..71.2, staggered) -->
+  <use href="#g_r3_wrap" x="0" y="0"/>
+  <use href="#g_r3_wrap" x="96" y="0"/>
+  <g>
+    <rect x="9.6" y="48.8" width="32.0" height="22.4" rx="2.1" fill="#162c36"/>
+    <path d="M11.4 49.8 H39.6 M10.6 50.6 V69.4" fill="none" stroke="#2a4f5e" stroke-width="1.3" stroke-linecap="round" opacity=".82"/>
+    <path d="M11.6 70.2 H39.8 M40.6 50.6 V69.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+    <path d="M14 57.2 C22 58.2, 30 56.2, 38 57.5" fill="none" stroke="#11222b" stroke-width="0.85" opacity=".64"/>
+    <path d="M15 63.8 C23 62.9, 31 64.6, 38 63.6" fill="none" stroke="#2a4f5e" stroke-width="0.65" opacity=".45"/>
+
+    <rect x="43.2" y="48.8" width="29.2" height="22.4" rx="2.2" fill="#1d3946"/>
+    <path d="M45.0 49.8 H70.4 M44.2 50.6 V69.4" fill="none" stroke="#2a4f5e" stroke-width="1.35" stroke-linecap="round" opacity=".88"/>
+    <path d="M45.2 70.2 H70.6 M71.4 50.6 V69.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+    <path d="M47 56.6 C54 55.7, 62 57.5, 69 56.4" fill="none" stroke="#11222b" stroke-width="0.9" opacity=".6"/>
+    <path d="M48 63.2 C55 64.0, 63 62.4, 69 63.4" fill="none" stroke="#2a4f5e" stroke-width="0.7" opacity=".48"/>
+    <ellipse cx="58" cy="60.0" rx="2.4" ry="0.95" fill="#142832" opacity=".52"/>
+  </g>
+
+  <!-- Row 4 (y = 72.8..95.2, staggered) -->
+  <use href="#g_r4_wrap" x="0" y="0"/>
+  <use href="#g_r4_wrap" x="96" y="0"/>
+  <g>
+    <rect x="21.6" y="72.8" width="36.0" height="22.4" rx="2.2" fill="#1a3440"/>
+    <path d="M23.4 73.8 H55.6 M22.6 74.6 V93.4" fill="none" stroke="#2a4f5e" stroke-width="1.35" stroke-linecap="round" opacity=".86"/>
+    <path d="M23.6 94.2 H55.8 M56.6 74.6 V93.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+    <path d="M26 81.2 C35 82.2, 45 80.2, 54 81.6" fill="none" stroke="#11222b" stroke-width="0.9" opacity=".62"/>
+    <path d="M28 87.8 C37 86.9, 46 88.6, 54 87.6" fill="none" stroke="#2a4f5e" stroke-width="0.7" opacity=".46"/>
+    <ellipse cx="41" cy="84.4" rx="2.6" ry="1.0" fill="#11222b" opacity=".5"/>
+
+    <rect x="59.2" y="72.8" width="27.2" height="22.4" rx="2.0" fill="#162c36"/>
+    <path d="M61.0 73.8 H84.4 M60.2 74.6 V93.4" fill="none" stroke="#2a4f5e" stroke-width="1.3" stroke-linecap="round" opacity=".82"/>
+    <path d="M61.2 94.2 H84.6 M85.4 74.6 V93.4" fill="none" stroke="#0d1b22" stroke-width="1.2" stroke-linecap="round" opacity=".78"/>
+    <path d="M63 81.5 C70 80.6, 77 82.4, 83 81.3" fill="none" stroke="#11222b" stroke-width="0.85" opacity=".62"/>
+    <path d="M64 88.0 C71 88.9, 78 87.2, 83 88.2" fill="none" stroke="#2a4f5e" stroke-width="0.65" opacity=".44"/>
+  </g>
+
+  <!-- 3x3 seamless wrap of delicate pale-aqua water-caustic light ripples -->
+  <use href="#grotte_caustics" x="-96" y="-96"/>
+  <use href="#grotte_caustics" x="0" y="-96"/>
+  <use href="#grotte_caustics" x="96" y="-96"/>
+  <use href="#grotte_caustics" x="-96" y="0"/>
+  <use href="#grotte_caustics" x="0" y="0"/>
+  <use href="#grotte_caustics" x="96" y="0"/>
+  <use href="#grotte_caustics" x="-96" y="96"/>
+  <use href="#grotte_caustics" x="0" y="96"/>
+  <use href="#grotte_caustics" x="96" y="96"/>
+
+  <!-- Subtle damp volcanic basalt mineral grain -->
+  <rect width="96" height="96" filter="url(#grotteGrain)" opacity="0.11"/>
+</svg>

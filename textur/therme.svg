@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <!-- Family Dragon Thermal Bath (Drachentherme): bright, warm honey-travertine
+       ashlar masonry with mineral striations and top-left bevels, accented by a
+       turquoise-glazed mosaic wave frieze (Liuliwa / Mediterranean) with fine
+       gold fillets. Strictly seamless 96x96 tile. -->
+  <defs>
+    <filter id="travGrain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.55 0.16" numOctaves="2" seed="7" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.6 0 0 0 -1.1" result="a"/>
+      <feFlood flood-color="#8c7a5c"/>
+      <feComposite in2="a" operator="in"/>
+    </filter>
+
+    <!-- Wrapping block for row 2 (x = -23.3..23.3, reused at +96) -->
+    <g id="row2_wrap">
+      <rect x="-23.3" y="20.7" width="46.6" height="18.6" rx="1.2" fill="#e9dec7"/>
+      <path d="M-22.3 21.7 H22.3 M-22.3 21.7 V38.3" fill="none" stroke="#faf5ea" stroke-width="1.3" opacity=".88"/>
+      <path d="M-22.3 38.3 H22.3 M22.3 21.7 V38.3" fill="none" stroke="#cbbda3" stroke-width="1.3" opacity=".72"/>
+      <!-- Travertine sedimentary veins -->
+      <path d="M-19 26.5 C-8 25.6, 5 27.2, 19 26.2" fill="none" stroke="#dfd1b7" stroke-width="0.8" opacity=".6"/>
+      <path d="M-16 32.8 C-4 33.4, 8 31.9, 20 32.9" fill="none" stroke="#f7f1e4" stroke-width="0.7" opacity=".75"/>
+      <ellipse cx="6" cy="29.5" rx="2.4" ry="0.7" fill="#dcd0b8" opacity=".55"/>
+    </g>
+
+    <!-- Wrapping block for row 3 (x = -31.3..15.3, reused at +96) -->
+    <g id="row3_wrap">
+      <rect x="-31.3" y="54.7" width="46.6" height="19.6" rx="1.2" fill="#f1e8d6"/>
+      <path d="M-30.3 55.7 H14.3 M-30.3 55.7 V73.3" fill="none" stroke="#fbf7ee" stroke-width="1.3" opacity=".88"/>
+      <path d="M-30.3 73.3 H14.3 M14.3 55.7 V73.3" fill="none" stroke="#cbbda3" stroke-width="1.3" opacity=".72"/>
+      <path d="M-26 61.5 C-14 62.3, -2 60.8, 11 61.8" fill="none" stroke="#dfd1b7" stroke-width="0.75" opacity=".55"/>
+      <path d="M-24 68.0 C-10 67.2, 2 68.7, 12 67.8" fill="none" stroke="#f8f3e8" stroke-width="0.7" opacity=".75"/>
+      <ellipse cx="-8" cy="64.8" rx="2.8" ry="0.65" fill="#dcd0b8" opacity=".5"/>
+    </g>
+
+    <!-- Wrapping block for row 4 (x = -11.3..35.3, reused at +96) -->
+    <g id="row4_wrap">
+      <rect x="-11.3" y="75.7" width="46.6" height="19.6" rx="1.2" fill="#eae0ca"/>
+      <path d="M-10.3 76.7 H34.3 M-10.3 76.7 V94.3" fill="none" stroke="#faf5ea" stroke-width="1.3" opacity=".88"/>
+      <path d="M-10.3 94.3 H34.3 M34.3 76.7 V94.3" fill="none" stroke="#cbbda3" stroke-width="1.3" opacity=".72"/>
+      <path d="M-7 82.2 C6 81.4, 19 83.1, 31 82.0" fill="none" stroke="#dfd1b7" stroke-width="0.8" opacity=".58"/>
+      <path d="M-5 88.8 C8 89.5, 20 88.0, 32 89.0" fill="none" stroke="#f7f1e4" stroke-width="0.7" opacity=".72"/>
+      <ellipse cx="14" cy="85.4" rx="2.2" ry="0.65" fill="#d9ccb2" opacity=".55"/>
+    </g>
+  </defs>
+
+  <!-- Warm lime-travertine mortar base -->
+  <rect width="96" height="96" fill="#d5c8b0"/>
+
+  <!-- Row 1 (y = 0.7..19.3) -->
+  <g>
+    <rect x="0.7" y="0.7" width="46.6" height="18.6" rx="1.2" fill="#efe6d3"/>
+    <path d="M1.7 1.7 H46.3 M1.7 1.7 V18.3" fill="none" stroke="#faf5ea" stroke-width="1.3" opacity=".88"/>
+    <path d="M1.7 18.3 H46.3 M46.3 1.7 V18.3" fill="none" stroke="#cbbda3" stroke-width="1.3" opacity=".72"/>
+    <path d="M5 6.8 C17 6.0, 30 7.6, 43 6.5" fill="none" stroke="#dfd1b7" stroke-width="0.75" opacity=".55"/>
+    <path d="M7 13.0 C19 13.8, 31 12.4, 42 13.2" fill="none" stroke="#f8f3e8" stroke-width="0.7" opacity=".75"/>
+    <ellipse cx="26" cy="9.8" rx="2.5" ry="0.65" fill="#dcd0b8" opacity=".5"/>
+
+    <rect x="48.7" y="0.7" width="46.6" height="18.6" rx="1.2" fill="#ebe1cc"/>
+    <path d="M49.7 1.7 H94.3 M49.7 1.7 V18.3" fill="none" stroke="#faf5ea" stroke-width="1.3" opacity=".88"/>
+    <path d="M49.7 18.3 H94.3 M94.3 1.7 V18.3" fill="none" stroke="#cbbda3" stroke-width="1.3" opacity=".72"/>
+    <path d="M53 7.2 C65 8.1, 78 6.4, 91 7.3" fill="none" stroke="#dfd1b7" stroke-width="0.8" opacity=".58"/>
+    <path d="M55 13.5 C67 12.7, 79 14.0, 90 13.1" fill="none" stroke="#f7f1e4" stroke-width="0.7" opacity=".72"/>
+    <ellipse cx="71" cy="10.2" rx="2.1" ry="0.65" fill="#dcd0b8" opacity=".52"/>
+  </g>
+
+  <!-- Row 2 (y = 20.7..39.3, staggered) -->
+  <use href="#row2_wrap" x="0" y="0"/>
+  <use href="#row2_wrap" x="96" y="0"/>
+  <g>
+    <rect x="24.7" y="20.7" width="46.6" height="18.6" rx="1.2" fill="#f2ead9"/>
+    <path d="M25.7 21.7 H70.3 M25.7 21.7 V38.3" fill="none" stroke="#fcf9f1" stroke-width="1.3" opacity=".9"/>
+    <path d="M25.7 38.3 H70.3 M70.3 21.7 V38.3" fill="none" stroke="#cbbda3" stroke-width="1.3" opacity=".72"/>
+    <path d="M29 26.8 C41 27.6, 54 26.0, 67 27.0" fill="none" stroke="#e0d3ba" stroke-width="0.75" opacity=".52"/>
+    <path d="M31 33.2 C43 32.4, 56 33.9, 68 33.0" fill="none" stroke="#faf5ea" stroke-width="0.7" opacity=".78"/>
+    <ellipse cx="49" cy="29.8" rx="2.6" ry="0.65" fill="#ded2ba" opacity=".48"/>
+  </g>
+
+  <!-- Narrow turquoise-glazed mosaic wave frieze (y = 40..54) -->
+  <g>
+    <!-- Glazed turquoise base -->
+    <rect x="0" y="40.8" width="96" height="12.4" fill="#2a8789"/>
+    <!-- Subtle top ceramic glaze highlight & bottom depth -->
+    <rect x="0" y="41.2" width="96" height="2.6" fill="#4aa8aa" opacity=".55"/>
+    <rect x="0" y="50.4" width="96" height="2.4" fill="#1e686b" opacity=".55"/>
+    <!-- Fine mosaic tile divisions (every 16px, centered cleanly) -->
+    <g stroke="#1b5c5f" stroke-width="0.7" opacity=".48">
+      <line x1="8" y1="41" x2="8" y2="53"/>
+      <line x1="24" y1="41" x2="24" y2="53"/>
+      <line x1="40" y1="41" x2="40" y2="53"/>
+      <line x1="56" y1="41" x2="56" y2="53"/>
+      <line x1="72" y1="41" x2="72" y2="53"/>
+      <line x1="88" y1="41" x2="88" y2="53"/>
+    </g>
+    <!-- Continuous seamless Art-Nouveau / Liuliwa wave (24px period x 4) -->
+    <path d="M0 47 C4 43.8, 8 43.8, 12 47 C16 50.2, 20 50.2, 24 47 C28 43.8, 32 43.8, 36 47 C40 50.2, 44 50.2, 48 47 C52 43.8, 56 43.8, 60 47 C64 50.2, 68 50.2, 72 47 C76 43.8, 80 43.8, 84 47 C88 50.2, 92 50.2, 96 47"
+          fill="none" stroke="#e8d8a8" stroke-width="1.05" opacity=".88"/>
+    <!-- Subtle pale-gold crest pearls -->
+    <g fill="#e8d8a8" opacity=".78">
+      <circle cx="6" cy="48.2" r="0.85"/>
+      <circle cx="18" cy="45.8" r="0.85"/>
+      <circle cx="30" cy="48.2" r="0.85"/>
+      <circle cx="42" cy="45.8" r="0.85"/>
+      <circle cx="54" cy="48.2" r="0.85"/>
+      <circle cx="66" cy="45.8" r="0.85"/>
+      <circle cx="78" cy="48.2" r="0.85"/>
+      <circle cx="90" cy="45.8" r="0.85"/>
+    </g>
+    <!-- Upper & lower gold fillets -->
+    <rect x="0" y="39.8" width="96" height="1.1" fill="#c9a65a"/>
+    <line x1="0" y1="41.1" x2="96" y2="41.1" stroke="#f5ebd4" stroke-width="0.5" opacity=".7"/>
+    <rect x="0" y="52.9" width="96" height="1.1" fill="#c9a65a"/>
+    <line x1="0" y1="54.25" x2="96" y2="54.25" stroke="#b9aa90" stroke-width="0.6" opacity=".6"/>
+  </g>
+
+  <!-- Row 3 (y = 54.7..74.3, staggered) -->
+  <use href="#row3_wrap" x="0" y="0"/>
+  <use href="#row3_wrap" x="96" y="0"/>
+  <g>
+    <rect x="16.7" y="54.7" width="46.6" height="19.6" rx="1.2" fill="#ede3ce"/>
+    <path d="M17.7 55.7 H62.3 M17.7 55.7 V73.3" fill="none" stroke="#faf5ea" stroke-width="1.3" opacity=".88"/>
+    <path d="M17.7 73.3 H62.3 M62.3 55.7 V73.3" fill="none" stroke="#cbbda3" stroke-width="1.3" opacity=".72"/>
+    <path d="M21 61.0 C33 60.2, 46 61.9, 59 60.8" fill="none" stroke="#dfd1b7" stroke-width="0.8" opacity=".56"/>
+    <path d="M23 67.6 C35 68.4, 48 66.8, 58 67.8" fill="none" stroke="#f7f1e4" stroke-width="0.7" opacity=".74"/>
+    <ellipse cx="42" cy="64.5" rx="2.4" ry="0.65" fill="#dcd0b8" opacity=".52"/>
+  </g>
+
+  <!-- Row 4 (y = 75.7..95.3, staggered) -->
+  <use href="#row4_wrap" x="0" y="0"/>
+  <use href="#row4_wrap" x="96" y="0"/>
+  <g>
+    <rect x="36.7" y="75.7" width="46.6" height="19.6" rx="1.2" fill="#f0e7d5"/>
+    <path d="M37.7 76.7 H82.3 M37.7 76.7 V94.3" fill="none" stroke="#fbf7ee" stroke-width="1.3" opacity=".88"/>
+    <path d="M37.7 94.3 H82.3 M82.3 76.7 V94.3" fill="none" stroke="#cbbda3" stroke-width="1.3" opacity=".72"/>
+    <path d="M41 82.8 C53 83.6, 66 81.9, 79 82.9" fill="none" stroke="#dfd1b7" stroke-width="0.75" opacity=".54"/>
+    <path d="M43 89.2 C55 88.4, 68 89.8, 79 88.9" fill="none" stroke="#f8f3e8" stroke-width="0.7" opacity=".75"/>
+    <ellipse cx="60" cy="85.8" rx="2.7" ry="0.65" fill="#dcd0b8" opacity=".5"/>
+  </g>
+
+  <!-- Subtle porous travertine grain -->
+  <rect width="96" height="96" filter="url(#travGrain)" opacity="0.11"/>
+</svg>

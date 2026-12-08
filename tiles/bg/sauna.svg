@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="83.14" viewBox="0 0 96 83.14">
+  <!-- Drachen-Sauna (bg/sauna): Warme honig-bernsteinfarbene Hinoki-Holzlatten
+       waagrecht mit Nut-Fuge, sanfter Maserung und einem Band aus warmem
+       Vulkan-Basaltstein mit feinen Goldlinien.
+       Das Spiel schneidet die Mitte (x 24..72, y 9..74) aus und kachelt sie
+       gespiegelt - alle Linien sind daher symmetrisch angelegt. -->
+  <rect width="96" height="83.14" fill="#e1b67a"/>
+
+  <!-- Abgestufte Hinoki-Holzlatten -->
+  <rect x="0" y="9" width="96" height="12" fill="#e5bd84"/>
+  <rect x="0" y="21" width="96" height="11.5" fill="#daad6f"/>
+  <rect x="0" y="50.5" width="96" height="11.5" fill="#daad6f"/>
+  <rect x="0" y="62" width="96" height="12" fill="#e5bd84"/>
+
+  <!-- Sanfte Oberlicht-Kanten & Maserung -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M0 10.0 H96 M0 63.0 H96" stroke="#f6dcaf" stroke-width="0.9" opacity=".78"/>
+    <path d="M0 22.0 H96 M0 51.5 H96" stroke="#efd09f" stroke-width="0.9" opacity=".76"/>
+    <path d="M0 15.0 C16 14.3, 32 15.7, 48 15.0 C64 15.7, 80 14.3, 96 15.0" stroke="#ca975a" stroke-width="0.65" opacity=".48"/>
+    <path d="M0 26.8 C16 27.4, 32 26.1, 48 26.8 C64 26.1, 80 27.4, 96 26.8" stroke="#c08c4f" stroke-width="0.65" opacity=".48"/>
+    <path d="M0 56.2 C16 55.5, 32 56.9, 48 56.2 C64 56.9, 80 55.5, 96 56.2" stroke="#c08c4f" stroke-width="0.65" opacity=".48"/>
+    <path d="M0 68.0 C16 68.7, 32 67.3, 48 68.0 C64 67.3, 80 68.7, 96 68.0" stroke="#ca975a" stroke-width="0.65" opacity=".48"/>
+  </g>
+
+  <!-- Symmetrische Nut-Fugen & Stoesse -->
+  <g fill="#9f7240">
+    <rect x="0" y="8.5" width="96" height="1"/>
+    <rect x="0" y="20.5" width="96" height="1"/>
+    <rect x="0" y="61.5" width="96" height="1"/>
+    <rect x="0" y="73.5" width="96" height="1"/>
+    <rect x="47.5" y="9" width="1" height="12"/>
+    <rect x="23.5" y="21" width="1" height="11.5"/>
+    <rect x="71.5" y="21" width="1" height="11.5"/>
+    <rect x="23.5" y="50.5" width="1" height="11.5"/>
+    <rect x="71.5" y="50.5" width="1" height="11.5"/>
+    <rect x="47.5" y="62" width="1" height="12"/>
+  </g>
+
+  <!-- Vulkan-Basaltstein-Friesband (y 32.5..50.5, zentriert um 41.5) -->
+  <rect x="0" y="33.5" width="96" height="16" fill="#3d3634"/>
+  <!-- Obere & untere Basalt-Riemchen symmetrisch um x = 48 -->
+  <g>
+    <rect x="0.6" y="34.1" width="22.8" height="7.0" rx="0.8" fill="#584f4c"/>
+    <rect x="24.6" y="34.1" width="22.8" height="7.0" rx="0.8" fill="#524947"/>
+    <rect x="48.6" y="34.1" width="22.8" height="7.0" rx="0.8" fill="#524947"/>
+    <rect x="72.6" y="34.1" width="22.8" height="7.0" rx="0.8" fill="#584f4c"/>
+
+    <rect x="0" y="41.9" width="11.4" height="7.0" rx="0.8" fill="#534a48"/>
+    <rect x="12.6" y="41.9" width="22.8" height="7.0" rx="0.8" fill="#5c5350"/>
+    <rect x="36.6" y="41.9" width="22.8" height="7.0" rx="0.8" fill="#584f4c"/>
+    <rect x="60.6" y="41.9" width="22.8" height="7.0" rx="0.8" fill="#5c5350"/>
+    <rect x="84.6" y="41.9" width="11.4" height="7.0" rx="0.8" fill="#534a48"/>
+  </g>
+  <!-- Dezente Basalt-Oberlichtfasen & Goldlinien -->
+  <g fill="none" stroke="#766c68" stroke-width="0.8" opacity=".65">
+    <path d="M25.4 34.9 H46.6 M49.4 34.9 H70.6 M37.4 42.7 H58.6"/>
+  </g>
+  <rect x="0" y="32.5" width="96" height="1.15" fill="#c9a65a"/>
+  <rect x="0" y="49.35" width="96" height="1.15" fill="#c9a65a"/>
+</svg>

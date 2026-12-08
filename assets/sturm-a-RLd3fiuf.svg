@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Sturmtrank A: gourd bottle (hulu, the Daoist sign of alchemy), gold cap, red silk cord with tassel, sparks and wind swirls inside (draft) -->
+  <defs>
+    <clipPath id="body"><path d="M128 230 C66 230 66 150 104 138 C88 128 88 86 116 78 L116 66 L140 66 L140 78 C168 86 168 128 152 138 C190 150 190 230 128 230 Z"/></clipPath>
+    <linearGradient id="liquid" x1="70" y1="0" x2="186" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd08a"/><stop offset=".45" stop-color="#ef8a30"/><stop offset="1" stop-color="#8a2c0c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="120" cy="184" r="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff0b8" stop-opacity=".85"/><stop offset="1" stop-color="#fff0b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="70" y1="0" x2="186" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".25"/><stop offset=".5" stop-color="#fbeee0" stop-opacity=".06"/><stop offset="1" stop-color="#d6a982" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7e6a6"/><stop offset=".5" stop-color="#cf9b34"/><stop offset="1" stop-color="#8a5a14"/>
+    </linearGradient>
+  </defs>
+
+  <!-- gold cap with a little ring -->
+  <path d="M112 50 L144 50 L146 68 L110 68 Z" fill="url(#gold)" stroke="#5e3d0c" stroke-width="2"/>
+  <path d="M112 50 L144 50" stroke="#fff3c4" stroke-width="2"/>
+  <circle cx="128" cy="42" r="7" fill="none" stroke="url(#gold)" stroke-width="3.5"/>
+  <path d="M112 60 L144 60" stroke="#8a5a14" stroke-width="1.5"/>
+
+  <g clip-path="url(#body)">
+    <rect x="60" y="66" width="136" height="166" fill="url(#glass)"/>
+    <rect x="60" y="104" width="136" height="128" fill="url(#liquid)"/>
+    <rect x="60" y="104" width="136" height="128" fill="url(#glow)"/>
+    <ellipse cx="128" cy="104" rx="36" ry="4" fill="#ffe2b0" fill-opacity=".85"/>
+    <!-- wind swirls inside -->
+    <g fill="none" stroke="#fff4dc" stroke-opacity=".7" stroke-width="2.2" stroke-linecap="round">
+      <path d="M90 196 C100 176 132 178 138 192 C142 204 124 208 120 198"/>
+      <path d="M134 162 C146 150 166 156 164 170"/>
+      <path d="M108 124 C118 116 136 118 140 128"/>
+    </g>
+    <!-- rising sparks -->
+    <g fill="#fff2b0">
+      <circle cx="104" cy="168" r="2"/><circle cx="150" cy="182" r="2.4"/><circle cx="126" cy="148" r="1.8"/><circle cx="160" cy="210" r="1.6"/><circle cx="112" cy="214" r="2"/><circle cx="138" cy="118" r="1.6"/>
+    </g>
+    <ellipse cx="128" cy="228" rx="44" ry="10" fill="#4a1406" fill-opacity=".5"/>
+  </g>
+  <path d="M128 230 C66 230 66 150 104 138 C88 128 88 86 116 78 L116 66 L140 66 L140 78 C168 86 168 128 152 138 C190 150 190 230 128 230 Z" fill="none" stroke="#1d2533" stroke-opacity=".55" stroke-width="3"/>
+  <path d="M128 230 C66 230 66 150 104 138 C88 128 88 86 116 78 L116 66 L140 66 L140 78 C168 86 168 128 152 138 C190 150 190 230 128 230 Z" fill="none" stroke="#fff1e0" stroke-opacity=".6" stroke-width="1.5"/>
+
+  <!-- red silk cord round the waist, knot and tassel -->
+  <path d="M104 138 Q128 146 152 138" fill="none" stroke="#b3283a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M104 138 Q128 146 152 138" fill="none" stroke="#e05a68" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="150" cy="140" r="5" fill="#b3283a" stroke="#6e1220" stroke-width="1.5"/>
+  <path d="M150 145 Q154 160 160 172" fill="none" stroke="#b3283a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M156 170 L164 170 L168 196 L152 196 Z" fill="#c33447" stroke="#6e1220" stroke-width="1.5"/>
+  <path d="M156 178 L156 196 M160 178 L160 196 M164 178 L164 196" stroke="#8e1a2c" stroke-width="1"/>
+  <rect x="155" y="168" width="10" height="4" rx="1" fill="url(#gold)"/>
+
+  <!-- highlights -->
+  <path d="M84 170 Q78 196 90 216" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-opacity=".8"/>
+  <path d="M102 94 Q98 106 102 120" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-opacity=".8"/>
+  <path d="M120 70 L120 78" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-opacity=".8"/>
+</svg>

@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <!-- Sunlit Mediterranean Palace Kitchen Wall (bg/kueche): soft warm limewashed
+       cream/ivory plaster with top-left light and a horizontal band of hand-painted
+       glazed Mediterranean ceramic tiles in terracotta (#c86d4a), turquoise-cerulean
+       (#35898e), and warm ochre (#d9a74e) with neat cream grout lines.
+       Strictly seamless 96x96 tile. -->
+  <defs>
+    <!-- Top-left sunlit limewash plaster micro-texture (seamless stitch) -->
+    <filter id="plasterGrain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" seed="19" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -1.15" result="a"/>
+      <feFlood flood-color="#9b8364"/>
+      <feComposite in2="a" operator="in"/>
+    </filter>
+
+    <!-- Soft limewash plaster undulations wrapped 3x3 for strict edge seamlessness -->
+    <g id="plaster_wrap">
+      <ellipse cx="22" cy="14" rx="18" ry="8" fill="#ebe0cc" opacity=".52"/>
+      <ellipse cx="70" cy="22" rx="16" ry="7" fill="#ebe0cc" opacity=".46"/>
+      <ellipse cx="14" cy="76" rx="17" ry="8" fill="#ebe0cc" opacity=".48"/>
+      <ellipse cx="64" cy="84" rx="19" ry="7" fill="#ebe0cc" opacity=".50"/>
+      <path d="M8 10 Q22 6, 36 12" fill="none" stroke="#faf5ea" stroke-width="1.1" opacity=".65" stroke-linecap="round"/>
+      <path d="M52 24 Q68 20, 84 25" fill="none" stroke="#faf5ea" stroke-width="1.0" opacity=".60" stroke-linecap="round"/>
+      <path d="M10 72 Q26 68, 42 73" fill="none" stroke="#faf5ea" stroke-width="1.0" opacity=".60" stroke-linecap="round"/>
+      <path d="M58 86 Q74 82, 88 87" fill="none" stroke="#faf5ea" stroke-width="1.1" opacity=".65" stroke-linecap="round"/>
+      <!-- Subtle warm lime-plaster mineral flecks -->
+      <g fill="#d8c8af" opacity=".48">
+        <circle cx="15" cy="20" r="0.65"/>
+        <circle cx="46" cy="11" r="0.6"/>
+        <circle cx="83" cy="15" r="0.7"/>
+        <circle cx="31" cy="29" r="0.6"/>
+        <circle cx="24" cy="68" r="0.65"/>
+        <circle cx="53" cy="77" r="0.7"/>
+        <circle cx="86" cy="70" r="0.6"/>
+        <circle cx="41" cy="89" r="0.65"/>
+      </g>
+    </g>
+
+    <!-- Reusable glaze top-left highlight & bottom-right shadow for 14.6x18.6 tiles -->
+    <g id="tile_bevel">
+      <path d="M0.9 17.7 V0.9 H13.7" fill="none" stroke="#fffaf0" stroke-width="1.0" opacity=".62"/>
+      <path d="M0.9 17.7 H13.7 V0.9" fill="none" stroke="#5a4232" stroke-width="0.9" opacity=".22"/>
+    </g>
+  </defs>
+
+  <!-- Warm limewashed cream/ivory plaster base -->
+  <rect width="96" height="96" fill="#f2eadc"/>
+
+  <!-- 3x3 tiled limewash clouds & flecks for seamless vertical/horizontal wrap -->
+  <use href="#plaster_wrap" x="-96" y="-96"/>
+  <use href="#plaster_wrap" x="0" y="-96"/>
+  <use href="#plaster_wrap" x="96" y="-96"/>
+  <use href="#plaster_wrap" x="-96" y="0"/>
+  <use href="#plaster_wrap" x="0" y="0"/>
+  <use href="#plaster_wrap" x="96" y="0"/>
+  <use href="#plaster_wrap" x="-96" y="96"/>
+  <use href="#plaster_wrap" x="0" y="96"/>
+  <use href="#plaster_wrap" x="96" y="96"/>
+
+  <!-- Horizontal Mediterranean hand-painted ceramic tile band (y = 35..61) -->
+  <g>
+    <!-- Upper cream plaster molding & slim terracotta bullnose fillet -->
+    <rect x="0" y="34.8" width="96" height="2.0" fill="#e8dbc6"/>
+    <line x1="0" y1="35.1" x2="96" y2="35.1" stroke="#fcf8f0" stroke-width="0.8" opacity=".85"/>
+    <rect x="0" y="36.8" width="96" height="1.1" fill="#c86d4a"/>
+    <line x1="0" y1="37.0" x2="96" y2="37.0" stroke="#e49b7d" stroke-width="0.45" opacity=".75"/>
+
+    <!-- Neat cream ceramic grout bed (y = 37.9..58.1) -->
+    <rect x="0" y="37.9" width="96" height="20.2" fill="#ede4d3"/>
+
+    <!-- Tile 1 (x = 0.7..15.3): Cream glaze with terracotta quatrefoil & ochre heart -->
+    <g transform="translate(0.7 38.7)">
+      <rect width="14.6" height="18.6" rx="0.9" fill="#f8f1e4"/>
+      <path d="M7.3 3.2 C8.8 5.6, 8.8 7.6, 7.3 9.3 C5.8 7.6, 5.8 5.6, 7.3 3.2 Z" fill="#c86d4a"/>
+      <path d="M7.3 15.4 C8.8 13.0, 8.8 11.0, 7.3 9.3 C5.8 11.0, 5.8 13.0, 7.3 15.4 Z" fill="#c86d4a"/>
+      <path d="M2.2 9.3 C4.4 7.8, 5.8 7.8, 7.3 9.3 C5.8 10.8, 4.4 10.8, 2.2 9.3 Z" fill="#c86d4a"/>
+      <path d="M12.4 9.3 C10.2 7.8, 8.8 7.8, 7.3 9.3 C8.8 10.8, 10.2 10.8, 12.4 9.3 Z" fill="#c86d4a"/>
+      <circle cx="7.3" cy="9.3" r="1.55" fill="#d9a74e"/>
+      <g fill="#35898e" opacity=".88">
+        <circle cx="2.7" cy="3.2" r="0.85"/>
+        <circle cx="11.9" cy="3.2" r="0.85"/>
+        <circle cx="2.7" cy="15.4" r="0.85"/>
+        <circle cx="11.9" cy="15.4" r="0.85"/>
+      </g>
+      <use href="#tile_bevel"/>
+    </g>
+
+    <!-- Tile 2 (x = 16.7..31.3): Turquoise-cerulean glaze with cream diamond & ochre star -->
+    <g transform="translate(16.7 38.7)">
+      <rect width="14.6" height="18.6" rx="0.9" fill="#35898e"/>
+      <rect x="0" y="0" width="14.6" height="4.2" rx="0.9" fill="#4aa2a7" opacity=".32"/>
+      <path d="M7.3 2.8 L12.3 9.3 L7.3 15.8 L2.3 9.3 Z" fill="none" stroke="#f8f1e4" stroke-width="1.05" opacity=".9"/>
+      <path d="M7.3 4.8 L10.7 9.3 L7.3 13.8 L3.9 9.3 Z" fill="#d9a74e"/>
+      <circle cx="7.3" cy="9.3" r="1.35" fill="#f8f1e4"/>
+      <g fill="#f8f1e4" opacity=".85">
+        <circle cx="2.6" cy="3.0" r="0.7"/>
+        <circle cx="12.0" cy="3.0" r="0.7"/>
+        <circle cx="2.6" cy="15.6" r="0.7"/>
+        <circle cx="12.0" cy="15.6" r="0.7"/>
+      </g>
+      <use href="#tile_bevel"/>
+    </g>
+
+    <!-- Tile 3 (x = 32.7..47.3): Warm ochre glaze with cream scroll & terracotta blossom -->
+    <g transform="translate(32.7 38.7)">
+      <rect width="14.6" height="18.6" rx="0.9" fill="#d9a74e"/>
+      <rect x="0" y="0" width="14.6" height="4.0" rx="0.9" fill="#ecc274" opacity=".35"/>
+      <circle cx="7.3" cy="9.3" r="4.6" fill="none" stroke="#f8f1e4" stroke-width="1.0" opacity=".92"/>
+      <path d="M7.3 5.7 L9.8 9.3 L7.3 12.9 L4.8 9.3 Z" fill="#c86d4a"/>
+      <circle cx="7.3" cy="9.3" r="1.15" fill="#f8f1e4"/>
+      <path d="M2.5 3.3 Q7.3 5.2, 12.1 3.3" fill="none" stroke="#f8f1e4" stroke-width="0.8" opacity=".8"/>
+      <path d="M2.5 15.3 Q7.3 13.4, 12.1 15.3" fill="none" stroke="#f8f1e4" stroke-width="0.8" opacity=".8"/>
+      <use href="#tile_bevel"/>
+    </g>
+
+    <!-- Tile 4 (x = 48.7..63.3): Terracotta glaze with cream rosette & turquoise center -->
+    <g transform="translate(48.7 38.7)">
+      <rect width="14.6" height="18.6" rx="0.9" fill="#c86d4a"/>
+      <rect x="0" y="0" width="14.6" height="4.0" rx="0.9" fill="#dc8664" opacity=".32"/>
+      <path d="M7.3 3.4 C8.7 5.8, 8.7 7.6, 7.3 9.3 C5.9 7.6, 5.9 5.8, 7.3 3.4 Z" fill="#f8f1e4"/>
+      <path d="M7.3 15.2 C8.7 12.8, 8.7 11.0, 7.3 9.3 C5.9 11.0, 5.9 12.8, 7.3 15.2 Z" fill="#f8f1e4"/>
+      <path d="M2.4 9.3 C4.5 7.9, 5.9 7.9, 7.3 9.3 C5.9 10.7, 4.5 10.7, 2.4 9.3 Z" fill="#f8f1e4"/>
+      <path d="M12.2 9.3 C10.1 7.9, 8.7 7.9, 7.3 9.3 C8.7 10.7, 10.1 10.7, 12.2 9.3 Z" fill="#f8f1e4"/>
+      <circle cx="7.3" cy="9.3" r="1.45" fill="#35898e"/>
+      <g fill="#d9a74e" opacity=".92">
+        <circle cx="2.7" cy="3.2" r="0.8"/>
+        <circle cx="11.9" cy="3.2" r="0.8"/>
+        <circle cx="2.7" cy="15.4" r="0.8"/>
+        <circle cx="11.9" cy="15.4" r="0.8"/>
+      </g>
+      <use href="#tile_bevel"/>
+    </g>
+
+    <!-- Tile 5 (x = 64.7..79.3): Cream glaze with turquoise foliate diamond & ochre center -->
+    <g transform="translate(64.7 38.7)">
+      <rect width="14.6" height="18.6" rx="0.9" fill="#f8f1e4"/>
+      <path d="M7.3 2.9 L12.0 9.3 L7.3 15.7 L2.6 9.3 Z" fill="#35898e"/>
+      <path d="M7.3 5.4 L10.0 9.3 L7.3 13.2 L4.6 9.3 Z" fill="#f8f1e4"/>
+      <circle cx="7.3" cy="9.3" r="1.4" fill="#d9a74e"/>
+      <g fill="#c86d4a" opacity=".88">
+        <circle cx="2.7" cy="3.2" r="0.8"/>
+        <circle cx="11.9" cy="3.2" r="0.8"/>
+        <circle cx="2.7" cy="15.4" r="0.8"/>
+        <circle cx="11.9" cy="15.4" r="0.8"/>
+      </g>
+      <use href="#tile_bevel"/>
+    </g>
+
+    <!-- Tile 6 (x = 80.7..95.3): Warm ochre glaze with turquoise cross & terracotta dot -->
+    <g transform="translate(80.7 38.7)">
+      <rect width="14.6" height="18.6" rx="0.9" fill="#d9a74e"/>
+      <rect x="0" y="0" width="14.6" height="4.0" rx="0.9" fill="#ecc274" opacity=".35"/>
+      <path d="M7.3 3.4 C8.6 5.8, 8.6 7.7, 7.3 9.3 C6.0 7.7, 6.0 5.8, 7.3 3.4 Z" fill="#35898e"/>
+      <path d="M7.3 15.2 C8.6 12.8, 8.6 10.9, 7.3 9.3 C6.0 10.9, 6.0 12.8, 7.3 15.2 Z" fill="#35898e"/>
+      <path d="M2.4 9.3 C4.5 8.0, 5.9 8.0, 7.3 9.3 C5.9 10.6, 4.5 10.6, 2.4 9.3 Z" fill="#35898e"/>
+      <path d="M12.2 9.3 C10.1 8.0, 8.7 8.0, 7.3 9.3 C8.7 10.6, 10.1 10.6, 12.2 9.3 Z" fill="#35898e"/>
+      <circle cx="7.3" cy="9.3" r="1.5" fill="#f8f1e4"/>
+      <circle cx="7.3" cy="9.3" r="0.85" fill="#c86d4a"/>
+      <use href="#tile_bevel"/>
+    </g>
+
+    <!-- Lower slim terracotta bullnose fillet & cream plaster dado sill -->
+    <rect x="0" y="58.1" width="96" height="1.1" fill="#c86d4a"/>
+    <rect x="0" y="59.2" width="96" height="2.0" fill="#e8dbc6"/>
+    <line x1="0" y1="59.4" x2="96" y2="59.4" stroke="#fcf8f0" stroke-width="0.7" opacity=".75"/>
+    <line x1="0" y1="61.4" x2="96" y2="61.4" stroke="#cbbba2" stroke-width="0.7" opacity=".65"/>
+  </g>
+
+  <!-- Soft seamless limewash plaster grain overlay -->
+  <rect width="96" height="96" filter="url(#plasterGrain)" opacity="0.10"/>
+</svg>
